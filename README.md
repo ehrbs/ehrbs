@@ -1,4 +1,4 @@
-# 안녕하세요, ehrbs입니다 👋
+# 안녕하세요, 윤도균입니다 👋
 
 **Backend Development · AI Applications**
 
