@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 286" role="img" aria-labelledby="title">
+<title id="title">ehrbs.dev — Backend &amp; AI Engineering</title>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101731"/><stop offset=".55" stop-color="#32256b"/><stop offset="1" stop-color="#503097"/></linearGradient>
+  <linearGradient id="wire" x2="1" y2="1"><stop stop-color="#55e0ed"/><stop offset="1" stop-color="#d9a5ff"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#b885ff" stop-opacity=".32"/><stop offset="1" stop-color="#b885ff" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0v26" fill="none" stroke="#e6ddff" stroke-opacity=".09"/></pattern>
+  <clipPath id="frame"><rect width="1200" height="286" rx="25"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="1200" height="286" fill="url(#bg)"/>
+  <ellipse cx="965" cy="115" rx="306" ry="240" fill="url(#glow)"/>
+  <path d="M560 0h640v286H560z" fill="url(#grid)"/>
+  <path d="M709 218L803 156l93 24 93-115 99 32 77-47M803 156l69-80 117-11M896 180l126 45 66-128m-99-32 33 160" stroke="url(#wire)" stroke-width="2" fill="none" opacity=".75"/>
+  <g fill="#171938" stroke="url(#wire)" stroke-width="3">
+    <circle cx="709" cy="218" r="7"/><circle cx="803" cy="156" r="12"/><circle cx="872" cy="76" r="7"/><circle cx="896" cy="180" r="9"/><circle cx="989" cy="65" r="12"/><circle cx="1088" cy="97" r="11"/><circle cx="1022" cy="225" r="8"/><circle cx="1165" cy="50" r="5"/>
+  </g>
+  <circle cx="989" cy="65" r="4" fill="#f3ccff"/><circle cx="803" cy="156" r="4" fill="#adf2ff"/>
+  <rect x="65" y="56" width="26" height="4" rx="2" fill="#75e4ee"/>
+  <text x="64" y="157" fill="#fff" font-family="system-ui, sans-serif" font-size="83" font-weight="800" letter-spacing="-4">ehrbs<tspan fill="#bcb5ff">.dev</tspan></text>
+  <text x="68" y="208" fill="#e3e4ff" font-family="system-ui, sans-serif" font-size="24" font-weight="600" letter-spacing="2">BACKEND &amp; AI ENGINEERING</text>
+</g>
+<rect x=".5" y=".5" width="1199" height="285" rx="25" fill="none" stroke="#b2a6ec" stroke-opacity=".5"/>
+</svg>
