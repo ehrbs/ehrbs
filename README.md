@@ -1,48 +1,47 @@
-<div align="center">
-  <img width="100%" alt="ehrbs.dev | Backend &amp; AI Engineering" src="./profile-banner.svg" />
-</div>
+<img src="./profile-banner.svg" width="100%" alt="윤도균 · 백엔드와 AI 서비스를 개발합니다." />
 
-## 안녕하세요, 윤도균입니다 👋
+사용자가 **AI 답변의 출처와 판단 근거를 직접 확인할 수 있는 서비스**를 만듭니다. Java·Spring Boot로 업무 흐름을 구현하고, Python으로 데이터를 가공하고 검색 결과를 평가합니다.
 
-**Backend Development · AI Applications**
+## 대표 프로젝트
 
-Java와 Spring Boot로 서비스의 백엔드를 개발합니다. AI 프로젝트에서는 모델이 쓸 데이터를 준비하고, 검색·판단 결과를 사용자가 확인할 수 있는 기능으로 연결해 왔습니다.
+### [BizCite · 소상공인 법령 상담](https://github.com/bae-bong/ai_mini_project/tree/develop)
 
-## 🚀 Projects
+**기대 조항을 출처로 제시한 답변이 19건에서 21건으로 늘었습니다.** 같은 평가 질문 21개로 검색 개선 전후를 비교한 결과입니다.
 
-| 프로젝트 · 원본 저장소 | 내가 맡은 작업 |
+법령을 조항 단위로 나누고 시행일과 출처를 함께 저장했습니다. 일상어로 물어도 관련 조항을 찾도록 의미 기반 검색과 키워드 검색을 결합하고, 평가 질문을 직접 설계했습니다.
+
+`Python` · `FastAPI` · `PostgreSQL / pgvector` · `RAG`
+
+### [Jev · 복지 증빙 검토 에이전트](https://github.com/SKALAJB/JB) 🔒
+
+**HR 담당자가 AI의 권고와 근거를 확인한 뒤 최종 결정을 기록하는 기능**을 구현했습니다.
+
+학자금 신청 내역·증빙·심사 결과를 연결하는 DB와 API를 설계했습니다. 납입증명서에 지원 대상 외 비용이 섞여 금액을 확정하기 어려운 건은 담당자가 확인하도록 처리했습니다.
+
+`Java` · `Spring Boot` · `Jev 판단 결과 연동` · 팀 비공개 저장소
+
+### 다른 프로젝트
+
+- [**ESS 배터리 수명 예측**](https://github.com/ehrbs/skala-DSminiproject) · 초기 충·방전 신호로 회귀 모델을 비교했습니다. 변수 하나를 쓰는 Ridge 모델을 선택하고, 다른 실험 배치에서 단수명 셀을 얼마나 놓치는지 확인했습니다.
+- [**스타트업 투자 평가**](https://github.com/songjung-good/ai_analysis) · 후보 기업의 제품과 고객 적용 사례를 찾아 출처와 함께 다음 분석 단계로 넘기는 탐색 기능을 개발했습니다.
+- [**TravelOnNa**](https://github.com/Beoduelchi05/TravelOnNa_BackEnd) · Spring Boot와 MySQL로 여행자의 프로필, 여행 일정, 나만의 지도 기능의 백엔드를 개발했습니다.
+
+## 기술 스택
+
+| 분야 | 사용 기술 |
 | :--- | :--- |
-| [**Jev · 복지 증빙 검토 자동화**](https://github.com/SKALAJB/JB)<br>🔒 팀 비공개 저장소 | 학자금 신청·증빙·심사 결과를 연결하는 DB와 API를 설계했습니다. HR 담당자가 AI의 권고와 근거를 확인하고 최종 결정을 기록하는 기능을 구현했습니다. |
-| [**BizCite · 소상공인 법령 상담 RAG**](https://github.com/bae-bong/ai_mini_project/tree/develop) | 법령을 조항 단위로 나누고 시행일·출처와 함께 저장했습니다. 검색 방식을 개선한 뒤 같은 평가 질문 21개에서 기대 조항을 출처로 제시한 답변이 **19건에서 21건**으로 늘었습니다. |
-| [**ESS 배터리 수명 예측**](https://github.com/ehrbs/skala-DSminiproject) | 초기 충·방전 데이터로 회귀 모델을 비교했습니다. 10번째와 100번째 사이클의 방전 용량 차이에서 구한 변수 하나로 Ridge 모델을 학습하고, 다른 실험 배치에서 수명이 짧은 셀을 얼마나 놓치는지 확인했습니다. |
-| [**스타트업 투자 평가 · 후보 탐색**](https://github.com/songjung-good/ai_analysis) | 후보 기업의 제품과 고객 적용 사례를 검색하고, 선정 근거와 출처를 다음 분석 단계에 전달하는 탐색 기능을 개발했습니다. 검색 실패와 조건에 맞는 후보가 없는 경우를 구분했습니다. |
-| [**TravelOnNa · 여행 서비스 백엔드**](https://github.com/Beoduelchi05/TravelOnNa_BackEnd) | Java·Spring Boot와 MySQL로 사용자 프로필, 여행 일정, 나만의 지도 기능의 백엔드를 개발했습니다. |
+| **백엔드** | Java · Spring Boot · Spring Data JPA · FastAPI · REST API |
+| **AI · 검색** | Python · RAG · LangChain · LangGraph · pgvector |
+| **분석 · 저장** | pandas · scikit-learn · XGBoost · LightGBM · SQL · PostgreSQL · MySQL |
 
-## 🛠 Tech Stack
+<details>
+<summary>프론트엔드 · 인프라 · 협업 도구</summary>
 
-**백엔드 · API**
+JavaScript · [Vue.js 실습](https://github.com/ehrbs/skala-vue-SKYLA) · Docker · Kubernetes · Linux · Git · GitHub · Slack
 
-![Java](https://img.shields.io/badge/Java-A63B58?style=for-the-badge&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3C7831?style=for-the-badge&logo=springboot&logoColor=white) ![Spring Data JPA](https://img.shields.io/badge/Spring%20Data%20JPA-477645?style=for-the-badge) ![FastAPI](https://img.shields.io/badge/FastAPI-007C76?style=for-the-badge&logo=fastapi&logoColor=white) ![REST API](https://img.shields.io/badge/REST%20API-525E87?style=for-the-badge)
+</details>
 
-**데이터 저장 · 검색**
-
-![SQL](https://img.shields.io/badge/SQL-55508F?style=for-the-badge) ![MySQL](https://img.shields.io/badge/MySQL-1F617B?style=for-the-badge&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-315D8A?style=for-the-badge&logo=postgresql&logoColor=white) ![pgvector](https://img.shields.io/badge/pgvector-544599?style=for-the-badge)
-
-**AI 상담 · 에이전트**
-
-![Python](https://img.shields.io/badge/Python-3467A1?style=for-the-badge&logo=python&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-6946A6?style=for-the-badge) ![LangChain](https://img.shields.io/badge/LangChain-236253?style=for-the-badge&logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-325D50?style=for-the-badge&logo=langgraph&logoColor=white)
-
-**데이터 분석 · 모델링**
-
-![Pandas](https://img.shields.io/badge/Pandas-533987?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-9C501D?style=for-the-badge&logo=scikitlearn&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-955136?style=for-the-badge) ![LightGBM](https://img.shields.io/badge/LightGBM-447543?style=for-the-badge)
-
-**프론트엔드 · 인프라 · 협업 도구 사용 경험**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-80631B?style=for-the-badge&logo=javascript&logoColor=white) ![Vue.js](https://img.shields.io/badge/Vue.js-267354?style=for-the-badge&logo=vuedotjs&logoColor=white) ![Git](https://img.shields.io/badge/Git-A64434?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-414558?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-1C669A?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-375DA8?style=for-the-badge&logo=kubernetes&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-4A526B?style=for-the-badge&logo=linux&logoColor=white) ![Slack](https://img.shields.io/badge/Slack-633767?style=for-the-badge&logo=slack&logoColor=white)
-
-[Vue 실습 프로젝트 보기](https://github.com/ehrbs/skala-vue-SKYLA)
-
-## 🌱 교육과 활동
+## 교육 · 커뮤니티
 
 | 기간 | 활동 | 맡은 일 |
 | :--- | :--- | :--- |
@@ -52,13 +51,13 @@ Java와 Spring Boot로 서비스의 백엔드를 개발합니다. AI 프로젝�
 | 2024·2025 하반기 | **코드클럽 · 대학생 멘토** | 초등학생이 스크래치와 엔트리로 반복과 조건을 직접 실습하도록 지도했습니다. |
 | 2023 여름·겨울 | **새싹캠프 · 대학생 멘토** | 두 계절 캠프에 참여했고, 겨울에는 중학생에게 예시와 활동을 통해 AI 기초 개념을 설명했습니다. |
 
-## 🏆 수상
+### 수상
 
 - **프로젝트장려상** · 포스코 AI·BigData 아카데미 AI 프로젝트 평가
 - **봉사상** · 포스코 AI·BigData 아카데미 방장 활동
 - **우수상(총장상)** · 제6회 계명 아이디어톤. 학생 인터뷰를 바탕으로 공강에 이용할 캠퍼스 공간을 찾는 서비스를 기획했습니다.
 
-## 🎓 자격증
+### 자격증
 
 | 분야 | 자격 |
 | :--- | :--- |
